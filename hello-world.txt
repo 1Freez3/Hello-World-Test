@@ -1,0 +1,15 @@
+# Utwórz nowy folder i przejdź do niego
+mkdir hello-world
+cd hello-world
+
+# Utwórz plik
+echo 'print("Hello, World!")' > hello.py
+
+# Inicjalizuj repozytorium Git
+git init
+
+# Dodaj plik do śledzenia
+git add hello.py
+
+# Pierwszy commit
+git commit -m "Initial commit: Hello World"
